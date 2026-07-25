@@ -152,8 +152,17 @@ Smart-Parking-System/
 
 ## 👨‍💻 Author
 
-**Sushruto Majumdar**
-**Manish Kumar Dasr**
+### Sushruto Majumdar
+- B.Tech, Electronics & Communication Engineering
+- Techno International New Town
+- GitHub: https://github.com/SUSHRUTO
+- LinkedIn: https://www.linkedin.com/in/sushruto-majumdar/
+
+### Manish Kumar Das
+- B.Tech, Electronics & Communication Engineering
+- Techno International New Town
+- GitHub: https://github.com/ManishKDtm
+- LinkedIn: https://www.linkedin.com/in/manish-kd/>
 
 
 ---
