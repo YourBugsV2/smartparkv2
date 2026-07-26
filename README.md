@@ -1,5 +1,7 @@
 # 🚗 Smart Parking System using IoT
 
+Project Link : https://yourbugsv2.github.io/smartparkv2
+
 An IoT-based Smart Parking System designed to automate vehicle parking management by providing real-time slot monitoring, online parking reservation, QR-based authentication, and automated gate control. The system minimizes manual intervention, reduces congestion, and improves parking efficiency through cloud-based synchronization.
 
 ---
